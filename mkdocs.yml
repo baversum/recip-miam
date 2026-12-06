@@ -42,6 +42,7 @@ plugins:
             Plats: Mains
             Entrées & apéritif: Starters & appetizers
             Téléchargements: Downloads
+            Menu de la semaine: Weekly meal plan
             Tarte poire frangipane: Pear and frangipane tart
             Placek: Placek (apple crumble brioche)
             Pancakes banane: Banana pancakes
@@ -50,6 +51,7 @@ plugins:
             Banana bread avoine: Oat banana bread
             Poulet curry: Coconut chicken curry
             Poulet pomme cidre: Chicken with apples and cider
+            Poulet sauce moutarde: Chicken in mustard sauce
             Curry de lentilles corail aux épinards: Red lentil and spinach curry
             One pot mexicain chorizo riz: Mexican chorizo rice one pot
             One pot poulet basquaise: Chicken basquaise one pot
@@ -59,7 +61,7 @@ plugins:
             Dahl patate crémeux: Creamy potato dhal
             Caghuse: Caghuse (pork, onion and prune pot roast)
             Brandade de thon: Tuna brandade gratin
-            Pulled pork palette: Oven-baked pulled pork (pork shoulder)
+            Pulled pork palette: Stovetop pulled pork (pork shoulder)
             Gougères au fromage: Cheese gougères
             Velouté butternut coco curry: Butternut, coconut and curry velouté
             Compotée d'échalotes: Shallot compote
@@ -71,6 +73,7 @@ markdown_extensions:
 
 extra_javascript:
   - javascripts/recipe-export.js
+  - javascripts/meal-planner.js
 
 nav:
   - Accueil: index.md
@@ -84,6 +87,7 @@ nav:
   - Plats:
       - Poulet curry: recettes/poulet-curry.md
       - Poulet pomme cidre: recettes/poulet-pomme-cidre.md
+      - Poulet sauce moutarde: recettes/poulet-sauce-moutarde.md
       - Curry de lentilles corail aux épinards: recettes/curry-lentilles-corail-epinards.md
       - One pot mexicain chorizo riz: recettes/one-pot-mexicain-chorizo-riz.md
       - One pot poulet basquaise: recettes/one-pot-poulet-basquaise.md
@@ -99,3 +103,4 @@ nav:
       - Velouté butternut coco curry: recettes/veloute-butternut-coco-curry.md
       - Compotée d'échalotes: recettes/compotee-d-echalotes.md
   - Téléchargements: downloads.md
+  - Menu de la semaine: menu.md

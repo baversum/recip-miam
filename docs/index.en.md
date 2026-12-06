@@ -15,6 +15,7 @@ Welcome to my recipe notebook. Use the search bar to find a recipe by ingredient
 
 - [Coconut chicken curry](recettes/poulet-curry.md)
 - [Chicken with apples and cider](recettes/poulet-pomme-cidre.md)
+- [Chicken in mustard sauce](recettes/poulet-sauce-moutarde.md)
 - [Red lentil and spinach curry](recettes/curry-lentilles-corail-epinards.md)
 - [Mexican chorizo rice one pot](recettes/one-pot-mexicain-chorizo-riz.md)
 - [Chicken basquaise one pot](recettes/one-pot-poulet-basquaise.md)
@@ -24,7 +25,7 @@ Welcome to my recipe notebook. Use the search bar to find a recipe by ingredient
 - [Creamy potato dhal](recettes/dahl-patate-cremeux.md)
 - [Caghuse (pork, onion and prune pot roast)](recettes/caghuse.md)
 - [Tuna brandade gratin](recettes/brandade-de-thon.md)
-- [Oven-baked pulled pork (pork shoulder)](recettes/pulled-pork-palette.md)
+- [Stovetop pulled pork (pork shoulder)](recettes/pulled-pork-palette.md)
 
 ## Starters & appetizers
 
@@ -33,3 +34,5 @@ Welcome to my recipe notebook. Use the search bar to find a recipe by ingredient
 - [Shallot compote](recettes/compotee-d-echalotes.md)
 
 Want a local copy? All recipes can be downloaded as Markdown or standalone HTML from the [Downloads](downloads.md) page.
+
+Planning the week ahead? The [Weekly meal plan](menu.md) page builds a menu and a complete shopping list from the recipes you select, the number of people and the number of meals.

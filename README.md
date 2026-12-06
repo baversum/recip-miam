@@ -13,10 +13,12 @@ requirements.txt
 docs/
   index.fr.md / index.en.md
   downloads.fr.md / downloads.en.md
+  menu.fr.md / menu.en.md
   javascripts/recipe-export.js
+  javascripts/meal-planner.js
   recettes/
     tarte-poire-frangipane.fr.md / tarte-poire-frangipane.en.md
-    ... (19 recipes, two files per recipe)
+    ... (22 recipes, two files per recipe)
 ```
 
 Each page exists in two versions: `page.fr.md` (default language, served at the root) and `page.en.md` (served under `/en/`). The language switcher appears automatically in the site header.
@@ -24,7 +26,7 @@ Each page exists in two versions: `page.fr.md` (default language, served at the 
 ## Categories
 
 - **Desserts**: pear and frangipane tart, placek, banana pancakes, fruit jam, chocolate banana brownie, oat banana bread
-- **Mains**: coconut chicken curry, chicken with apples and cider, Mexican chorizo rice one pot, chicken basquaise one pot, croque monsieur with béchamel, potato and spring onion frittata, oven-baked stuffed potatoes, creamy potato dhal, caghuse, tuna brandade gratin
+- **Mains**: coconut chicken curry, chicken with apples and cider, chicken in mustard sauce, Mexican chorizo rice one pot, chicken basquaise one pot, croque monsieur with béchamel, potato and spring onion frittata, oven-baked stuffed potatoes, creamy potato dhal, caghuse, tuna brandade gratin, stovetop pulled pork
 - **Starters & appetizers**: cheese gougères, butternut and coconut velouté, shallot compote
 
 ## Adding a recipe
@@ -37,6 +39,10 @@ Each page exists in two versions: `page.fr.md` (default language, served at the 
 ## Recipe export
 
 The **Téléchargements / Downloads** page offers a client-side export tool: select recipes with checkboxes (one by one, by category, or all at once with the select all / deselect all button) and download a ZIP archive containing either the Markdown sources or standalone HTML pages. Everything runs in the browser: the ZIP is built locally (no external library), the Markdown sources are fetched from this repository on GitHub, and the recipe list is read from the site navigation at runtime, so the tool requires no maintenance when recipes are added.
+
+## Weekly meal plan
+
+The **Menu de la semaine / Weekly meal plan** page builds the week's menu and a complete shopping list: tick the recipes, set how many people eat each meal and how many meals each recipe must cover. The tool fetches the recipe sources from this repository, scales every ingredient (people ÷ recipe servings × meals) and aggregates them into a single shopping list, ready to copy or download as Markdown. Quantities are parsed automatically from the ingredient tables; "to taste" items (salt, pepper...) are grouped separately. Like the export tool, everything runs in the browser and the recipe list is read from the site navigation at runtime, so no maintenance is needed when recipes are added.
 
 ## Deployment
 

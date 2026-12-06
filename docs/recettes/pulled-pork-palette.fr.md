@@ -2,19 +2,20 @@
 title: Pulled pork palette
 category: plats
 temps_preparation: 20 min (dessalage 12 h)
-temps_cuisson: 4 h 30
+temps_cuisson: 4 h
 portions: 8
 tags:
   - pulled pork
   - porc
-  - four
+  - cocotte minute
+  - induction
   - burger
   - sauce bbq
 ---
 
 ## 1. Présentation
 
-Pulled pork au four à partir de palettes demi-sel avec os, dessalées la veille puis mises à cuire longtemps et doucement : la cuisson à 150 °C fait fondre le collagène, puis le morceau est désossé, effiloché et réenrobé dans son jus et une sauce BBQ maison. La sauce est préparée à part et ajoutée seulement à l'effilochage, pour doser selon l'usage (burgers, pâtes). Le dessalage est indispensable sur de la demi-sel, sinon le résultat est trop salé après réduction du jus. Pour 8 à 10 portions. Dessalage : 12 heures. Préparation : 20 minutes. Cuisson : 4 h 30. Repos : 30 minutes.
+Pulled pork cuit en cocotte minute sur plaque à induction, à partir de palettes demi-sel avec os dessalées la veille : 3 h à couvert à puissance 3/9 font fondre le collagène, puis 1 h à découvert à puissance 4/9 réduit le jus pour enrober la viande. Le morceau est ensuite désossé, effiloché et réenrobé dans son jus et une sauce BBQ maison. La sauce est préparée à part et ajoutée seulement à l'effilochage, pour doser selon l'usage (burgers, pâtes). Le dessalage est indispensable sur de la demi-sel, sinon le résultat est trop salé après réduction du jus. Pour 8 à 10 portions. Dessalage : 12 heures. Préparation : 20 minutes. Cuisson : 4 h. Repos : 30 minutes.
 
 ## 2. Ingrédients
 
@@ -55,9 +56,9 @@ Le sel du rub est volontairement réduit : la palette demi-sel reste salée à c
 
 ## 3. Matériel
 
-- Cocotte en fonte avec couvercle (ou plat creux plus feuille d'aluminium)
+- Cocotte minute (autocuiseur) sur plaque à induction, utilisée à couvert sans mise sous pression pour pouvoir vérifier le niveau de liquide
 - Grand récipient pour le dessalage
-- Sonde de four ou thermomètre à sonde
+- Thermomètre à sonde (facultatif, pour vérifier la température à cœur)
 - Pinceau ou mains pour masser le rub
 - 2 fourchettes ou pinces à effilocher
 - Grande planche ou plat à effilocher
@@ -84,12 +85,12 @@ Version express réservée à un morceau peu épais : eau froide renouvelée tou
 
 ### Cuisson
 
-1. Préchauffer le four à 150 °C.
-2. Verser le bouillon dans la cocotte, poser les deux palettes côté gras vers le haut.
-3. Enfourner à couvert pendant 3 h.
-4. Vérifier le niveau de liquide : il doit rester environ 1 cm au fond, ajouter 100 ml d'eau si nécessaire.
-5. Poursuivre la cuisson à découvert pendant 1 h à 1 h 15, jusqu'à ce que la sonde plantée dans le muscle entre sans résistance et que la température à cœur atteigne 90 à 92 °C.
-6. Sortir la cocotte, laisser reposer la viande 30 minutes à couvert.
+1. Verser le bouillon dans la cocotte minute, poser les deux palettes côté gras vers le haut et poser le couvercle, sans mise sous pression.
+2. Placer la cocotte sur la plaque à induction réglée à puissance 3/9. Cuire à couvert pendant 3 h, en visant un frémissement doux plutôt qu'un bouillon.
+3. Vérifier le niveau de liquide environ toutes les 30 minutes : dès que le fond diminue trop, ajouter 100 ml d'eau, sinon la viande risque d'accrocher.
+4. Au bout de 3 h, retirer le couvercle et monter la plaque à puissance 4/9. Poursuivre la cuisson 1 h à découvert pour réduire le jus, en remuant la viande de temps en temps et en ajoutant un peu d'eau si le fond menace d'accrocher.
+5. La cuisson est terminée quand une fourchette ou une sonde s'enfonce dans le muscle sans résistance et que la température à cœur atteint 90 à 92 °C.
+6. Couper la plaque et laisser reposer la viande 30 minutes dans la cocotte couverte.
 
 ### Sauce BBQ
 
@@ -106,7 +107,8 @@ Version express réservée à un morceau peu épais : eau froide renouvelée tou
 
 - Le dessalage n'est pas optionnel : la demi-sel libère son sel pendant les 4 h de cuisson et le jus réduit se concentre, ce qui laisse la viande trop salée sous la sauce.
 - La viande doit être à 90 °C minimum à cœur : avant, le collagène n'est pas transformé et l'effilochage tire des fibres dures au lieu de fils.
-- Si la surface colore trop fort avant l'heure, poser une feuille d'aluminium dessus et baisser à 140 °C.
+- La puissance 3/9 (échelle d'une plaque à induction à 9 niveaux) doit donner un frémissement, pas un bouillon : si le liquide bout franchement, descendre d'un cran ; si rien ne frémit, monter d'un cran.
+- Le niveau de liquide est la seule surveillance nécessaire : le fond doit rester couvert. Une palette qui accroche brûle son jus et lui donne un goût amer, d'où les ajouts d'eau réguliers dès que le fond diminue.
 - Dégraisser le jus de cuisson (le gras monte à la surface, le retirer à la cuillère) : sinon le pulled pork devient huileux une fois refroidi.
 - Ne pas noyer la viande dans la sauce au moment de l'effilochage : réassaisonner à l'assiette, la sauce masque rapidement la saveur du porc.
 
@@ -132,6 +134,7 @@ Version express réservée à un morceau peu épais : eau froide renouvelée tou
 
 ## 7. Variantes
 
+- Variante four : cuire à couvert 3 h à 150 °C, puis à découvert 1 h à 1 h 15, en vérifiant qu'il reste environ 1 cm de liquide au fond (ajouter 100 ml d'eau si nécessaire).
 - Remplacement du bouillon par 200 ml de cidre brut + 50 ml d'eau pour un fruité plus marqué.
 - Ajout de 2 c. à s. de sauce soja dans la sauce BBQ pour du salé-umami.
 - Remplacement du sucre roux par du miel (50 g) dans la sauce pour moins de caramel et un nappage plus fluide, adapté aux pâtes.

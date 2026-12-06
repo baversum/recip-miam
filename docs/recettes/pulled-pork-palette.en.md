@@ -1,20 +1,21 @@
 ---
-title: Oven-baked pulled pork (pork shoulder)
+title: Stovetop pulled pork (pork shoulder)
 category: plats
 temps_preparation: 20 min (12 h desalting)
-temps_cuisson: 4 h 30
+temps_cuisson: 4 h
 portions: 8
 tags:
   - pulled pork
   - pork
-  - oven
+  - stovetop
+  - induction
   - burger
   - bbq sauce
 ---
 
 ## 1. Overview
 
-Oven-baked pulled pork made from semi-salted bone-in pork shoulder, desalted the day before then cooked long and slow: the 150 °C cook melts the collagen, then the meat is deboned, shredded and coated again in its own juices and a homemade BBQ sauce. The sauce is made separately and only mixed in at the shredding stage, so it can be dosed by use (burgers, pasta). Desalting is a must with semi-salted meat, otherwise the result is too salty once the juices reduce. Makes 8 to 10 servings. Desalting: 12 hours. Preparation: 20 minutes. Cooking: 4 h 30. Resting: 30 minutes.
+Stovetop pulled pork made from semi-salted bone-in pork shoulders, desalted the day before: the covered cook at induction power 3/9 melts the collagen over 3 hours, then 1 more hour uncovered at power 4/9 reduces the juices to coat the meat. The meat is then deboned, shredded and mixed back into its defatted juices with a homemade BBQ sauce. The sauce is made separately and only mixed in at the shredding stage, so it can be dosed by use (burgers, pasta). Desalting is a must with semi-salted meat, otherwise the result is too salty once the juices reduce. Makes 8 to 10 servings. Desalting: 12 hours. Preparation: 20 minutes. Cooking: 4 h. Resting: 30 minutes.
 
 ## 2. Ingredients
 
@@ -55,9 +56,9 @@ The salt in the rub is deliberately low: the semi-salted shoulder stays salted t
 
 ## 3. Equipment
 
-- Cast iron Dutch oven with lid (or deep roasting dish plus foil)
+- Pressure cooker on an induction hob, used covered without pressurizing so the liquid level can be checked
 - Large container for desalting
-- Oven probe or probe thermometer
+- Probe thermometer (optional, to check the core temperature)
 - Brush or hands to massage the rub in
 - 2 forks or claws for shredding
 - Large board or dish for shredding
@@ -84,12 +85,12 @@ Express version, only for a thin cut: change the cold water every 30 minutes for
 
 ### Cooking
 
-1. Preheat the oven to 150 °C.
-2. Pour the stock into the Dutch oven, place the two shoulders fat side up.
-3. Bake covered for 3 h.
-4. Check the liquid level: about 1 cm should remain at the bottom, add 100 ml of water if needed.
-5. Continue cooking uncovered for 1 h to 1 h 15, until a probe inserted into the muscle slides in without resistance and the internal temperature reaches 90 to 92 °C.
-6. Take out of the oven and rest the meat 30 minutes, covered.
+1. Pour the stock into the pressure cooker, place the two shoulders fat side up and put the lid on, without pressurizing.
+2. Set the induction hob to power 3/9. Cook covered for 3 h, aiming for a gentle simmer rather than a boil.
+3. Check the liquid level about every 30 minutes: as soon as the bottom starts running low, add 100 ml of water, otherwise the meat will stick.
+4. After 3 h, take the lid off and raise the hob to power 4/9. Cook 1 more hour uncovered to reduce the juices, stirring the meat from time to time and adding a splash of water if it starts sticking.
+5. The cook is done when a fork or a probe slides into the muscle without resistance and the internal temperature reaches 90 to 92 °C.
+6. Switch the hob off and rest the meat 30 minutes in the covered pot.
 
 ### BBQ sauce
 
@@ -106,7 +107,8 @@ Express version, only for a thin cut: change the cold water every 30 minutes for
 
 - Desalting is not optional: semi-salted pork releases its salt during the 4 h cook and the reducing juices concentrate it, leaving the meat too salty underneath the sauce.
 - The meat must reach at least 90 °C at the core: below that the collagen is not converted and shredding pulls out tough strands instead of threads.
-- If the crust browns too fast, lay a sheet of foil on top and lower the oven to 140 °C.
+- Power 3/9 (a nine-level induction hob scale) must give a gentle simmer, not a boil: if the liquid boils hard, step down one level; if nothing simmers, step up one.
+- The liquid level is the only thing to watch: the bottom must stay covered. Meat that sticks burns its juices and turns them bitter, hence the regular water top-ups as soon as the bottom runs low.
 - Defat the cooking juices (the fat rises to the surface, skim it off with a spoon): otherwise the pulled pork turns greasy once cold.
 - Do not drown the meat in sauce when shredding: season at the table, the sauce quickly masks the pork flavour.
 
@@ -132,6 +134,7 @@ Express version, only for a thin cut: change the cold water every 30 minutes for
 
 ## 7. Variations
 
+- Oven version: bake covered for 3 h at 150 °C, then uncovered for 1 h to 1 h 15, checking that about 1 cm of liquid remains at the bottom (add 100 ml of water if needed).
 - Replace the stock with 200 ml of dry cider + 50 ml of water for a more fruity note.
 - Add 2 tbsp of soy sauce to the BBQ sauce for a salty-umami kick.
 - Replace the brown sugar with honey (50 g) in the sauce for less caramel and a looser glaze, better suited to pasta.

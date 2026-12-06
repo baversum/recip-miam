@@ -15,6 +15,7 @@ Bienvenue dans mon carnet de recettes. Utilise la barre de recherche pour trouve
 
 - [Poulet curry](recettes/poulet-curry.md)
 - [Poulet pomme cidre](recettes/poulet-pomme-cidre.md)
+- [Poulet sauce moutarde](recettes/poulet-sauce-moutarde.md)
 - [Curry de lentilles corail aux épinards](recettes/curry-lentilles-corail-epinards.md)
 - [One pot mexicain chorizo riz](recettes/one-pot-mexicain-chorizo-riz.md)
 - [One pot poulet basquaise](recettes/one-pot-poulet-basquaise.md)
@@ -33,3 +34,5 @@ Bienvenue dans mon carnet de recettes. Utilise la barre de recherche pour trouve
 - [Compotée d'échalotes](recettes/compotee-d-echalotes.md)
 
 Besoin d'une copie locale ? Toutes les recettes sont téléchargeables en Markdown ou en HTML autonome depuis la page [Téléchargements](downloads.md).
+
+Pour préparer la semaine, la page [Menu de la semaine](menu.md) génère un menu et la liste de courses complète à partir des recettes sélectionnées, du nombre de personnes et du nombre de repas.
