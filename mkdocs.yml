@@ -65,6 +65,7 @@ plugins:
             Gougères au fromage: Cheese gougères
             Velouté butternut coco curry: Butternut, coconut and curry velouté
             Compotée d'échalotes: Shallot compote
+            Rôti sanglier sauce grand veneur: Wild boar roast with grand veneur sauce
 
 markdown_extensions:
   - admonition
@@ -98,6 +99,7 @@ nav:
       - Caghuse: recettes/caghuse.md
       - Brandade de thon: recettes/brandade-de-thon.md
       - Pulled pork palette: recettes/pulled-pork-palette.md
+      - Rôti sanglier sauce grand veneur: recettes/roti-sanglier-sauce-grand-veneur.md
   - Entrées & apéritif:
       - Gougères au fromage: recettes/gougeres-au-fromage.md
       - Velouté butternut coco curry: recettes/veloute-butternut-coco-curry.md

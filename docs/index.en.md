@@ -26,6 +26,7 @@ Welcome to my recipe notebook. Use the search bar to find a recipe by ingredient
 - [Caghuse (pork, onion and prune pot roast)](recettes/caghuse.md)
 - [Tuna brandade gratin](recettes/brandade-de-thon.md)
 - [Stovetop pulled pork (pork shoulder)](recettes/pulled-pork-palette.md)
+- [Wild boar roast with grand veneur sauce](recettes/roti-sanglier-sauce-grand-veneur.md)
 
 ## Starters & appetizers
 

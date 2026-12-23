@@ -18,7 +18,7 @@ docs/
   javascripts/meal-planner.js
   recettes/
     tarte-poire-frangipane.fr.md / tarte-poire-frangipane.en.md
-    ... (22 recipes, two files per recipe)
+    ... (23 recipes, two files per recipe)
 ```
 
 Each page exists in two versions: `page.fr.md` (default language, served at the root) and `page.en.md` (served under `/en/`). The language switcher appears automatically in the site header.
@@ -26,7 +26,7 @@ Each page exists in two versions: `page.fr.md` (default language, served at the 
 ## Categories
 
 - **Desserts**: pear and frangipane tart, placek, banana pancakes, fruit jam, chocolate banana brownie, oat banana bread
-- **Mains**: coconut chicken curry, chicken with apples and cider, chicken in mustard sauce, Mexican chorizo rice one pot, chicken basquaise one pot, croque monsieur with béchamel, potato and spring onion frittata, oven-baked stuffed potatoes, creamy potato dhal, caghuse, tuna brandade gratin, stovetop pulled pork
+- **Mains**: coconut chicken curry, chicken with apples and cider, chicken in mustard sauce, Mexican chorizo rice one pot, chicken basquaise one pot, croque monsieur with béchamel, potato and spring onion frittata, oven-baked stuffed potatoes, creamy potato dhal, caghuse, tuna brandade gratin, stovetop pulled pork, wild boar roast with grand veneur sauce
 - **Starters & appetizers**: cheese gougères, butternut and coconut velouté, shallot compote
 
 ## Adding a recipe

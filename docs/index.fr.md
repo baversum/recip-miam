@@ -26,6 +26,7 @@ Bienvenue dans mon carnet de recettes. Utilise la barre de recherche pour trouve
 - [Caghuse](recettes/caghuse.md)
 - [Brandade de thon](recettes/brandade-de-thon.md)
 - [Pulled pork palette](recettes/pulled-pork-palette.md)
+- [Rôti de sanglier sauce grand veneur](recettes/roti-sanglier-sauce-grand-veneur.md)
 
 ## Entrées & apéritif
 
