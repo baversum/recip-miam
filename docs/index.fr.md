@@ -34,7 +34,7 @@ Bienvenue dans mon carnet de recettes. Utilise la barre de recherche pour trouve
 - [Velouté butternut coco curry](recettes/veloute-butternut-coco-curry.md)
 - [Compotée d'échalotes](recettes/compotee-d-echalotes.md)
 - [Verrine céleri pomme comté](recettes/verrine-celeri-pomme-comte.md)
-- [Mini cakes potimarron châtaignes](recettes/mini-cakes-potimarron-chataignes.md)
+- [Cake potimarron châtaignes](recettes/cake-potimarron-chataignes.md)
 
 Besoin d'une copie locale ? Toutes les recettes sont téléchargeables en Markdown ou en HTML autonome depuis la page [Téléchargements](downloads.md).
 

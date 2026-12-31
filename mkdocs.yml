@@ -66,7 +66,7 @@ plugins:
             Velouté butternut coco curry: Butternut, coconut and curry velouté
             Compotée d'échalotes: Shallot compote
             Verrine céleri pomme comté: Celery apple comté verrine
-            Mini cakes potimarron châtaignes: Pumpkin chestnut mini cakes
+            Cake potimarron châtaignes: Pumpkin chestnut cake
             Rôti sanglier sauce grand veneur: Wild boar roast with grand veneur sauce
 
 markdown_extensions:
@@ -107,6 +107,6 @@ nav:
       - Velouté butternut coco curry: recettes/veloute-butternut-coco-curry.md
       - Compotée d'échalotes: recettes/compotee-d-echalotes.md
       - Verrine céleri pomme comté: recettes/verrine-celeri-pomme-comte.md
-      - Mini cakes potimarron châtaignes: recettes/mini-cakes-potimarron-chataignes.md
+      - Cake potimarron châtaignes: recettes/cake-potimarron-chataignes.md
   - Téléchargements: downloads.md
   - Menu de la semaine: menu.md
