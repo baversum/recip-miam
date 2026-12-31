@@ -24,6 +24,7 @@ A fresh, crunchy appetizer verrine: a light Greek-yogurt celery remoulade base t
 | Greek yogurt | 250 g (2 pots of 125 g) |
 | Mild mustard | 1 tbsp (15 ml) |
 | Cider vinegar | 1 tsp (5 ml) |
+| Olive oil | 1 tbsp (15 ml) |
 | Sweet apples (Gala, Pink Lady) | 2 |
 | Pomegranate | 1 |
 | Comté | 80 g (in shavings) |
@@ -48,7 +49,7 @@ Celeriac water content varies with the season and how fresh the bulb is: allow u
 
 1. Peel the celeriac and grate it on the coarse side of the grater.
 2. Squeeze the grated celery in the tea towel only if it releases a lot of water: a fresh winter celeriac can be dry enough that squeezing is unnecessary.
-3. Mix the celery with the Greek yogurt, mustard, cider vinegar, juice of one lemon, salt and pepper. The remoulade should be creamy and well bound: if it looks dry, add a little more yogurt. Chill.
+3. Mix the celery with the Greek yogurt, mustard, cider vinegar, olive oil, juice of one lemon, salt and pepper. The remoulade should be creamy and well bound: if it looks dry, add a little more yogurt. Chill.
 4. Dice the apples into 5 mm cubes and toss with the juice of the second lemon to prevent browning.
 5. Cut the comté into shavings with the peeler.
 6. Roughly chop the walnuts and pick the parsley leaves.
@@ -67,6 +68,7 @@ Celeriac water content varies with the season and how fresh the bulb is: allow u
 
 ## 7. Variations
 
+- Add 2 tsp of mayonnaise to the dressing for a richer, classic-style remoulade.
 - Applesauce version: replace the raw apple dice with homemade applesauce. Cook the 2 peeled, diced apples in 2 tbsp of water, covered, 10 to 15 minutes over low heat, until soft. Drain off the excess juice and let cool before assembling the verrines. The texture turns melting-soft, and the crunch then comes from the walnuts and pomegranate.
 - Replace the apple with 2 pears.
 - Replace the pomegranate with clementine segments.

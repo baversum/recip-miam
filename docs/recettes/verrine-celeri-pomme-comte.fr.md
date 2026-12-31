@@ -24,6 +24,7 @@ Verrine fraîche et croquante pour l'apéritif : une base de céleri-rave façon
 | Yaourt grec | 250 g (2 pots de 125 g) |
 | Moutarde douce | 1 c. à s. (15 ml) |
 | Vinaigre de cidre | 1 c. à c. (5 ml) |
+| Huile d'olive | 1 c. à s. (15 ml) |
 | Pommes sucrées (Gala, Pink Lady) | 2 |
 | Grenade | 1 |
 | Comté | 80 g (en copeaux) |
@@ -48,7 +49,7 @@ La teneur en eau du céleri-rave varie selon la saison et la fraîcheur de la bo
 
 1. Éplucher le céleri-rave et le râper à la râpe à gros trous.
 2. Presser le céleri râpé dans le torchon seulement s'il rend beaucoup d'eau : un céleri-rave frais d'hiver peut être assez sec pour que le pressage soit inutile.
-3. Mélanger le céleri avec le yaourt grec, la moutarde, le vinaigre de cidre, le jus d'un citron, le sel et le poivre. La rémoulade doit être onctueuse et bien liée : si elle paraît sèche, ajouter un peu de yaourt. Réserver au réfrigérateur.
+3. Mélanger le céleri avec le yaourt grec, la moutarde, le vinaigre de cidre, l'huile d'olive, le jus d'un citron, le sel et le poivre. La rémoulade doit être onctueuse et bien liée : si elle paraît sèche, ajouter un peu de yaourt. Réserver au réfrigérateur.
 4. Couper les pommes en dés de 5 mm et les arroser du jus du deuxième citron pour éviter qu'elles noircissent.
 5. Couper le comté en copeaux à l'économe.
 6. Concasser grossièrement les noix et effeuiller le persil.
@@ -67,6 +68,7 @@ La teneur en eau du céleri-rave varie selon la saison et la fraîcheur de la bo
 
 ## 7. Variantes
 
+- Ajout de 2 c. à c. de mayonnaise dans la sauce pour une rémoulade plus riche, façon classique.
 - Version compote de pommes : remplacer les dés de pomme crus par une compote maison. Cuire les 2 pommes pelées et coupées en dés dans 2 c. à s. d'eau, 10 à 15 minutes à couvert à feu doux, jusqu'à obtenir une compote. Égoutter le jus en excès et laisser refroidir avant de monter les verrines. La texture devient fondante, le croquant est alors porté par les noix et la grenade.
 - Remplacement de la pomme par 2 poires.
 - Remplacement de la grenade par des quartiers de clémentine.
