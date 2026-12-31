@@ -32,6 +32,9 @@ Verrine fraîche et croquante pour l'apéritif : une base de céleri-rave façon
 | Persil plat | 1 petite botte |
 | Sel, poivre | selon goût |
 
+
+La teneur en eau du céleri-rave varie selon la saison et la fraîcheur de la boule : prévoir jusqu'à 300 g de yaourt grec au total. La rémoulade doit être onctueuse, ni sèche ni liquide ; ajuster le yaourt en conséquence.
+
 ## 3. Matériel
 
 - 1 râpe à gros trous

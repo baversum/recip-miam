@@ -32,6 +32,9 @@ A fresh, crunchy appetizer verrine: a light Greek-yogurt celery remoulade base t
 | Flat-leaf parsley | 1 small bunch |
 | Salt, pepper | to taste |
 
+
+Celeriac water content varies with the season and how fresh the bulb is: allow up to 300 g of Greek yogurt in total. The remoulade should be creamy, neither dry nor runny; adjust the yogurt accordingly.
+
 ## 3. Equipment
 
 - 1 coarse grater
