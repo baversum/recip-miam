@@ -65,6 +65,8 @@ plugins:
             Gougères au fromage: Cheese gougères
             Velouté butternut coco curry: Butternut, coconut and curry velouté
             Compotée d'échalotes: Shallot compote
+            Verrine céleri pomme comté: Celery apple comté verrine
+            Mini cakes potimarron châtaignes: Pumpkin chestnut mini cakes
             Rôti sanglier sauce grand veneur: Wild boar roast with grand veneur sauce
 
 markdown_extensions:
@@ -104,5 +106,7 @@ nav:
       - Gougères au fromage: recettes/gougeres-au-fromage.md
       - Velouté butternut coco curry: recettes/veloute-butternut-coco-curry.md
       - Compotée d'échalotes: recettes/compotee-d-echalotes.md
+      - Verrine céleri pomme comté: recettes/verrine-celeri-pomme-comte.md
+      - Mini cakes potimarron châtaignes: recettes/mini-cakes-potimarron-chataignes.md
   - Téléchargements: downloads.md
   - Menu de la semaine: menu.md

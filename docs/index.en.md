@@ -33,6 +33,8 @@ Welcome to my recipe notebook. Use the search bar to find a recipe by ingredient
 - [Cheese gougères](recettes/gougeres-au-fromage.md)
 - [Butternut, coconut and curry velouté](recettes/veloute-butternut-coco-curry.md)
 - [Shallot compote](recettes/compotee-d-echalotes.md)
+- [Celery apple comté verrine](recettes/verrine-celeri-pomme-comte.md)
+- [Pumpkin chestnut mini cakes](recettes/mini-cakes-potimarron-chataignes.md)
 
 Want a local copy? All recipes can be downloaded as Markdown or standalone HTML from the [Downloads](downloads.md) page.
 
