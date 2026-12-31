@@ -22,7 +22,7 @@ A fresh, crunchy appetizer verrine: a light Greek-yogurt celery remoulade base t
 |---|---|
 | Celeriac (celery root) | 1 large bulb (600 g whole, about 350 g net grated) |
 | Greek yogurt | 250 g (2 pots of 125 g) |
-| Mild mustard | 1 tsp (5 ml) |
+| Mild mustard | 1 tbsp (15 ml) |
 | Cider vinegar | 1 tsp (5 ml) |
 | Sweet apples (Gala, Pink Lady) | 2 |
 | Pomegranate | 1 |

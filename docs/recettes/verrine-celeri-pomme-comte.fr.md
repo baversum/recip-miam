@@ -22,7 +22,7 @@ Verrine fraîche et croquante pour l'apéritif : une base de céleri-rave façon
 |---|---|
 | Céleri-rave | 1 grosse boule (600 g brut, environ 350 g net râpé) |
 | Yaourt grec | 250 g (2 pots de 125 g) |
-| Moutarde douce | 1 c. à c. (5 ml) |
+| Moutarde douce | 1 c. à s. (15 ml) |
 | Vinaigre de cidre | 1 c. à c. (5 ml) |
 | Pommes sucrées (Gala, Pink Lady) | 2 |
 | Grenade | 1 |
