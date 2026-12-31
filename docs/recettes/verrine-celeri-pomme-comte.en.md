@@ -21,7 +21,7 @@ A fresh, crunchy appetizer verrine: a light Greek-yogurt celery remoulade base t
 | Ingredient | Quantity |
 |---|---|
 | Celeriac (celery root) | 1 large bulb (600 g whole, about 350 g net grated) |
-| Greek yogurt | 150 g (1 pot) |
+| Greek yogurt | 250 g (2 pots of 125 g) |
 | Mild mustard | 1 tsp (5 ml) |
 | Cider vinegar | 1 tsp (5 ml) |
 | Sweet apples (Gala, Pink Lady) | 2 |
@@ -35,7 +35,7 @@ A fresh, crunchy appetizer verrine: a light Greek-yogurt celery remoulade base t
 ## 3. Equipment
 
 - 1 coarse grater
-- 1 clean tea towel (to squeeze the celery)
+- 1 clean tea towel (to squeeze the celery only if needed)
 - 1 bowl
 - 1 vegetable peeler (for the comté shavings)
 - 1 small saucepan (for the applesauce variation)
@@ -44,8 +44,8 @@ A fresh, crunchy appetizer verrine: a light Greek-yogurt celery remoulade base t
 ## 4. Preparation
 
 1. Peel the celeriac and grate it on the coarse side of the grater.
-2. Squeeze the grated celery in the tea towel to remove as much water as possible: this keeps the verrine from going watery.
-3. Mix the squeezed celery with the Greek yogurt, mustard, cider vinegar, juice of one lemon, salt and pepper. Chill.
+2. Squeeze the grated celery in the tea towel only if it releases a lot of water: a fresh winter celeriac can be dry enough that squeezing is unnecessary.
+3. Mix the celery with the Greek yogurt, mustard, cider vinegar, juice of one lemon, salt and pepper. The remoulade should be creamy and well bound: if it looks dry, add a little more yogurt. Chill.
 4. Dice the apples into 5 mm cubes and toss with the juice of the second lemon to prevent browning.
 5. Cut the comté into shavings with the peeler.
 6. Roughly chop the walnuts and pick the parsley leaves.
@@ -53,7 +53,7 @@ A fresh, crunchy appetizer verrine: a light Greek-yogurt celery remoulade base t
 
 ## 5. Watch-outs
 
-- Do not skip squeezing the celery: residual water thins the dressing and makes the verrine soggy.
+- Celeriac varies a lot in water content depending on season and freshness: squeeze only if it releases liquid. Conversely, if the remoulade is too dry, fix it by adding a little more yogurt.
 - With the applesauce variation, drain the cooking juice well and let it cool before assembling, otherwise the verrine goes watery.
 - Assemble the verrines the same day, or transport the remoulade base in a sealed jar and assemble on site in 2 minutes.
 

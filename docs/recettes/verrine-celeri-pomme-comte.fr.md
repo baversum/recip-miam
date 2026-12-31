@@ -21,7 +21,7 @@ Verrine fraîche et croquante pour l'apéritif : une base de céleri-rave façon
 | Ingrédient | Quantité |
 |---|---|
 | Céleri-rave | 1 grosse boule (600 g brut, environ 350 g net râpé) |
-| Yaourt grec | 150 g (1 pot) |
+| Yaourt grec | 250 g (2 pots de 125 g) |
 | Moutarde douce | 1 c. à c. (5 ml) |
 | Vinaigre de cidre | 1 c. à c. (5 ml) |
 | Pommes sucrées (Gala, Pink Lady) | 2 |
@@ -35,7 +35,7 @@ Verrine fraîche et croquante pour l'apéritif : une base de céleri-rave façon
 ## 3. Matériel
 
 - 1 râpe à gros trous
-- 1 torchon propre (pour presser le céleri)
+- 1 torchon propre (pour presser le céleri si besoin)
 - 1 saladier
 - 1 économe (pour les copeaux de comté)
 - 1 petite casserole (pour la variante compote)
@@ -44,8 +44,8 @@ Verrine fraîche et croquante pour l'apéritif : une base de céleri-rave façon
 ## 4. Préparation
 
 1. Éplucher le céleri-rave et le râper à la râpe à gros trous.
-2. Presser le céleri râpé dans le torchon pour extraire un maximum d'eau : c'est ce qui empêche la verrine de rendre du liquide.
-3. Mélanger le céleri pressé avec le yaourt grec, la moutarde, le vinaigre de cidre, le jus d'un citron, le sel et le poivre. Réserver au réfrigérateur.
+2. Presser le céleri râpé dans le torchon seulement s'il rend beaucoup d'eau : un céleri-rave frais d'hiver peut être assez sec pour que le pressage soit inutile.
+3. Mélanger le céleri avec le yaourt grec, la moutarde, le vinaigre de cidre, le jus d'un citron, le sel et le poivre. La rémoulade doit être onctueuse et bien liée : si elle paraît sèche, ajouter un peu de yaourt. Réserver au réfrigérateur.
 4. Couper les pommes en dés de 5 mm et les arroser du jus du deuxième citron pour éviter qu'elles noircissent.
 5. Couper le comté en copeaux à l'économe.
 6. Concasser grossièrement les noix et effeuiller le persil.
@@ -53,7 +53,7 @@ Verrine fraîche et croquante pour l'apéritif : une base de céleri-rave façon
 
 ## 5. Points d'attention
 
-- Ne pas sauter le pressage du céleri : l'eau résiduelle fait tourner la sauce et détrempe la verrine.
+- Le céleri-rave varie beaucoup en teneur en eau selon la saison et la fraîcheur : ne le presser que s'il rend du liquide. À l'inverse, si la rémoulade est trop sèche, elle se corrige en ajoutant un peu de yaourt.
 - Avec la variante compote, bien égoutter le jus de cuisson et laisser refroidir avant de monter, sinon la verrine rend du liquide.
 - Monter les verrines le jour même, ou transporter la base rémoulade dans un bocal fermé et monter sur place en 2 minutes.
 
